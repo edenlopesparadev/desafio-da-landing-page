@@ -53,7 +53,7 @@ body {
 .botoes-principais {
   padding: 10px 24px;
   border-radius: 8px;
-  transition: background-color 0.3s;
+  transition: 0.3s;
 }
 
 .btn-contato:hover {
@@ -74,9 +74,9 @@ principal-texto {
 
 .principal-texto h1 {
   color: rgb(255, 255, 255);
-  font-size: 3.5rem; /* Tamanho grande para o título */
+  font-size: 5.2rem; /* Tamanho grande para o título */
   line-height: 1.2;
-  margin-bottom: 24px;
+  margin-bottom: 25px;
 }
 
 .principal-texto p {
@@ -98,27 +98,13 @@ principal-texto {
   padding: 14px 32px;
   border-radius: 8px;
   font-weight: 600;
-  box-shadow: 0 4px 14px rgba(255, 255, 255, 0.3); /* Sombra roxa bonita */
+  box-shadow: 0 4px 14px rgba(168, 3, 228, 0.3); /* Sombra roxa bonita */
   transition: transform 0.2s;
 }
 
 .botoes-principais:hover {
   transform: translateY(-2px); /* Efeito de 'subir' levemente */
   background-color: var(--cor-primaria-escura);
-}
-
-.redes-sociais {
-  display: flex;
-  gap: 20px;
-}
-.redes-sociais i {
-  font-size: 2rem;
-  color: var(--cor-texto-secundario);
-  transition: 0.3s;
-}
-.redes-sociais i:hover {
-  color: var(--cor-primaria);
-  transform: scale(1.1);
 }
 
 .imagemdoprogramer img {
@@ -163,7 +149,7 @@ igual */
   background-color: var(--cor-fundo);
   padding: 32px;
   border-radius: 12px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Sombra leve */
+  box-shadow: 0 4px 6px rgb(255, 249, 249); /* Sombra leve */
   border: 1px solid #e5e7eb; /* Borda bem fininha */
   transition: transform 0.3s, border-color 0.3s;
 }
@@ -172,13 +158,6 @@ igual */
 .card:hover {
   transform: translateY(-5px); /* O card sobe um pouquinho */
   border-color: var(--cor-primaria); /* A borda fica roxa */
-}
-
-/* Ícone dentro do card */
-.card i {
-  font-size: 3rem; /* Ícone grande */
-  color: var(--cor-primaria);
-  margin-bottom: 16px;
 }
 
 .card h3 {
@@ -201,7 +180,7 @@ igual */
   border-radius: 12px;
   overflow: hidden; /* Garante que a imagem não saia pelas bordas
 arredondadas */
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 10px rgb(255, 255, 255);
   border: 1px solid #e5e7eb;
   transition: transform 0.3s;
 }
@@ -258,14 +237,17 @@ arredondadas */
   background-color: yellow;
   color: rgb(255, 8, 8);
 }
+
 .botoes-projeto a:first-child:hover {
   background-color: var(--cor-primaria-escura);
 }
+
 /* Segundo botão (Código) */
 .botoes-projeto a:last-child {
   border: 1px solid var(--cor-primaria);
-  color: var(--cor-primaria);
+  color:rgb(255, 255, 255);
 }
+
 .botoes-projeto a:last-child:hover {
   background-color: #ede9fe;
 }
@@ -297,7 +279,7 @@ arredondadas */
   padding: 32px;
   width: 240px;
   border-radius: 12px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 6px rgb(255, 255, 255);
   display: flex;
   flex-direction: column;
   align-items: center;
